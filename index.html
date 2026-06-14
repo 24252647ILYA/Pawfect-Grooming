@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawfect Grooming — Austin, TX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ILLUSTRATED PET BACKGROUND -->
+  <div class="pet-bg" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+          <circle cx="16" cy="16" r="1.2" fill="rgba(180,140,100,0.12)"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#dots)"/>
+
+      <!-- ===== DOG 1 — Poodle sitting (top right) ===== -->
+      <g transform="translate(78%, 3%) scale(0.55)" opacity="0.09" stroke="#8B6B3D" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <!-- body pom -->
+        <circle cx="120" cy="220" r="75" stroke-width="2.5"/>
+        <!-- chest pom -->
+        <circle cx="120" cy="300" r="45" stroke-width="2"/>
+        <!-- head -->
+        <circle cx="120" cy="130" r="55" stroke-width="2.5"/>
+        <!-- snout -->
+        <ellipse cx="120" cy="158" rx="25" ry="18" stroke-width="2"/>
+        <!-- nose -->
+        <ellipse cx="120" cy="148" rx="10" ry="7" stroke-width="2" fill="rgba(139,107,61,0.15)"/>
+        <!-- eyes -->
+        <circle cx="100" cy="130" r="7" stroke-width="2"/>
+        <circle cx="140" cy="130" r="7" stroke-width="2"/>
+        <circle cx="102" cy="128" r="3" fill="rgba(139,107,61,0.3)" stroke="none"/>
+        <circle cx="142" cy="128" r="3" fill="rgba(139,107,61,0.3)" stroke="none"/>
+        <!-- ears — fluffy pom poms -->
+        <circle cx="68" cy="110" r="32" stroke-width="2"/>
+        <circle cx="172" cy="110" r="32" stroke-width="2"/>
+        <!-- top knot -->
+        <circle cx="120" cy="78" r="28" stroke-width="2"/>
+        <!-- bow -->
+        <path d="M106 62 Q120 52 134 62 Q120 72 106 62Z" stroke-width="1.5"/>
+        <!-- legs -->
+        <ellipse cx="85" cy="355" rx="18" ry="30" stroke-width="2"/>
+        <ellipse cx="155" cy="355" rx="18" ry="30" stroke-width="2"/>
+        <!-- feet poms -->
+        <circle cx="85" cy="382" r="18" stroke-width="1.5"/>
+        <circle cx="155" cy="382" r="18" stroke-width="1.5"/>
+        <!-- tail pom -->
+        <circle cx="192" cy="200" r="22" stroke-width="2"/>
+        <!-- smile -->
+        <path d="M108 165 Q120 174 132 165" stroke-width="2"/>
+        <!-- whiskers -->
+        <line x1="96" y1="158" x2="68" y2="152" stroke-width="1"/>
+        <line x1="96" y1="163" x2="68" y2="163" stroke-width="1"/>
+        <line x1="144" y1="158" x2="172" y2="152" stroke-width="1"/>
+        <line x1="144" y1="163" x2="172" y2="163" stroke-width="1"/>
+      </g>
+
+      <!-- ===== DOG 2 — Corgi lying down (bottom left) ===== -->
+      <g transform="translate(-2%, 68%) scale(0.5)" opacity="0.08" stroke="#8B6B3D" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <!-- body -->
+        <ellipse cx="220" cy="200" rx="160" ry="90" stroke-width="2.5"/>
+        <!-- head -->
+        <circle cx="360" cy="140" r="70" stroke-width="2.5"/>
+        <!-- snout -->
+        <ellipse cx="415" cy="160" rx="38" ry="28" stroke-width="2"/>
+        <!-- nose -->
+        <ellipse cx="440" cy="150" rx="14" ry="10" stroke-width="2" fill="rgba(139,107,61,0.1)"/>
+        <!-- eyes -->
+        <circle cx="365" cy="122" r="9" stroke-width="2"/>
+        <circle cx="395" cy="115" r="9" stroke-width="2"/>
+        <circle cx="366" cy="120" r="4" fill="rgba(139,107,61,0.25)" stroke="none"/>
+        <circle cx="396" cy="113" r="4" fill="rgba(139,107,61,0.25)" stroke="none"/>
+        <!-- ears — big pointed corgi ears -->
+        <path d="M330 80 L295 10 L350 50 Z" stroke-width="2"/>
+        <path d="M370 72 L400 5 L415 55 Z" stroke-width="2"/>
+        <!-- inner ear -->
+        <path d="M330 72 L308 22 L342 48 Z" stroke-width="1"/>
+        <path d="M372 65 L396 14 L408 50 Z" stroke-width="1"/>
+        <!-- paws front -->
+        <ellipse cx="100" cy="270" rx="28" ry="18" stroke-width="2"/>
+        <ellipse cx="160" cy="278" rx="28" ry="18" stroke-width="2"/>
+        <!-- paws back -->
+        <ellipse cx="295" cy="278" rx="28" ry="18" stroke-width="2"/>
+        <!-- toe lines -->
+        <line x1="88" y1="264" x2="88" y2="278" stroke-width="1"/>
+        <line x1="100" y1="262" x2="100" y2="278" stroke-width="1"/>
+        <line x1="112" y1="264" x2="112" y2="278" stroke-width="1"/>
+        <!-- tail -->
+        <path d="M70 190 Q20 150 10 110 Q30 120 50 160 Q60 175 70 190" stroke-width="2"/>
+        <!-- smile -->
+        <path d="M405 168 Q418 178 430 168" stroke-width="2"/>
+        <!-- tongue -->
+        <path d="M412 175 Q418 188 424 175" stroke-width="1.5"/>
+        <!-- fur texture lines -->
+        <path d="M200 150 Q220 140 240 148" stroke-width="1" stroke-dasharray="3 3"/>
+        <path d="M180 170 Q210 158 240 168" stroke-width="1" stroke-dasharray="3 3"/>
+        <path d="M160 190 Q200 178 240 188" stroke-width="1" stroke-dasharray="3 3"/>
+      </g>
+
+      <!-- ===== CAT — sitting (mid left) ===== -->
+      <g transform="translate(0%, 22%) scale(0.45)" opacity="0.07" stroke="#8B6B3D" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <!-- body -->
+        <ellipse cx="150" cy="300" rx="90" ry="120" stroke-width="2.5"/>
+        <!-- head -->
+        <circle cx="150" cy="155" r="75" stroke-width="2.5"/>
+        <!-- ears -->
+        <path d="M90 100 L70 30 L130 75 Z" stroke-width="2"/>
+        <path d="M210 100 L230 30 L170 75 Z" stroke-width="2"/>
+        <!-- inner ear -->
+        <path d="M95 95 L80 45 L122 72 Z" stroke-width="1"/>
+        <path d="M205 95 L220 45 L178 72 Z" stroke-width="1"/>
+        <!-- eyes — big cat eyes -->
+        <ellipse cx="118" cy="148" rx="18" ry="22" stroke-width="2"/>
+        <ellipse cx="182" cy="148" rx="18" ry="22" stroke-width="2"/>
+        <!-- pupils -->
+        <ellipse cx="118" cy="148" rx="6" ry="16" fill="rgba(139,107,61,0.2)" stroke="none"/>
+        <ellipse cx="182" cy="148" rx="6" ry="16" fill="rgba(139,107,61,0.2)" stroke="none"/>
+        <!-- nose -->
+        <path d="M140 170 L150 163 L160 170 L150 178 Z" stroke-width="1.5"/>
+        <!-- mouth -->
+        <path d="M150 178 Q138 190 128 186" stroke-width="1.5"/>
+        <path d="M150 178 Q162 190 172 186" stroke-width="1.5"/>
+        <!-- whiskers -->
+        <line x1="128" y1="168" x2="80" y2="158" stroke-width="1"/>
+        <line x1="128" y1="173" x2="80" y2="173" stroke-width="1"/>
+        <line x1="128" y1="178" x2="80" y2="188" stroke-width="1"/>
+        <line x1="172" y1="168" x2="220" y2="158" stroke-width="1"/>
+        <line x1="172" y1="173" x2="220" y2="173" stroke-width="1"/>
+        <line x1="172" y1="178" x2="220" y2="188" stroke-width="1"/>
+        <!-- paws -->
+        <ellipse cx="105" cy="400" rx="30" ry="18" stroke-width="2"/>
+        <ellipse cx="195" cy="400" rx="30" ry="18" stroke-width="2"/>
+        <!-- toe lines -->
+        <line x1="92" y1="395" x2="92" y2="408" stroke-width="1"/>
+        <line x1="105" y1="392" x2="105" y2="408" stroke-width="1"/>
+        <line x1="118" y1="395" x2="118" y2="408" stroke-width="1"/>
+        <!-- tail curled -->
+        <path d="M220 380 Q300 340 310 280 Q318 220 280 200 Q250 185 240 220" stroke-width="2"/>
+        <!-- fur on chest -->
+        <path d="M120 240 Q150 228 180 240" stroke-width="1" stroke-dasharray="4 3"/>
+        <path d="M110 265 Q150 250 190 265" stroke-width="1" stroke-dasharray="4 3"/>
+      </g>
+
+      <!-- ===== SMALL DOG — Schnauzer (bottom right) ===== -->
+      <g transform="translate(80%, 70%) scale(0.42)" opacity="0.07" stroke="#8B6B3D" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <!-- body -->
+        <ellipse cx="160" cy="250" rx="100" ry="110" stroke-width="2.5"/>
+        <!-- head -->
+        <circle cx="160" cy="125" r="68" stroke-width="2.5"/>
+        <!-- beard / muzzle block -->
+        <ellipse cx="160" cy="172" rx="40" ry="35" stroke-width="2"/>
+        <!-- nose -->
+        <ellipse cx="160" cy="152" rx="14" ry="10" stroke-width="2" fill="rgba(139,107,61,0.12)"/>
+        <!-- eyes -->
+        <circle cx="132" cy="118" r="10" stroke-width="2"/>
+        <circle cx="188" cy="118" r="10" stroke-width="2"/>
+        <circle cx="133" cy="116" r="4" fill="rgba(139,107,61,0.25)" stroke="none"/>
+        <circle cx="189" cy="116" r="4" fill="rgba(139,107,61,0.25)" stroke="none"/>
+        <!-- eyebrows — schnauzer trademark -->
+        <path d="M120 105 Q132 98 144 104" stroke-width="2.5"/>
+        <path d="M176 104 Q188 97 200 104" stroke-width="2.5"/>
+        <!-- ears folded -->
+        <path d="M100 90 Q70 60 80 30 Q105 55 110 85" stroke-width="2"/>
+        <path d="M220 90 Q250 60 240 30 Q215 55 210 85" stroke-width="2"/>
+        <!-- legs -->
+        <rect x="80" y="340" width="38" height="65" rx="18" stroke-width="2"/>
+        <rect x="142" y="340" width="38" height="65" rx="18" stroke-width="2"/>
+        <!-- paws -->
+        <ellipse cx="99" cy="405" rx="22" ry="14" stroke-width="2"/>
+        <ellipse cx="161" cy="405" rx="22" ry="14" stroke-width="2"/>
+        <!-- tail stub -->
+        <path d="M250 220 Q290 200 295 175" stroke-width="3" stroke-linecap="round"/>
+        <!-- mustache lines -->
+        <path d="M128 168 Q160 158 192 168" stroke-width="1" stroke-dasharray="3 2"/>
+        <path d="M122 178 Q160 165 198 178" stroke-width="1" stroke-dasharray="3 2"/>
+        <!-- body fur texture -->
+        <path d="M90 220 Q160 205 230 220" stroke-width="1" stroke-dasharray="5 4"/>
+        <path d="M82 248 Q160 230 238 248" stroke-width="1" stroke-dasharray="5 4"/>
+      </g>
+
+      <!-- ===== PAW PRINTS scattered ===== -->
+      <g opacity="0.07" fill="rgba(139,107,61,0.4)" stroke="none">
+        <!-- paw 1 -->
+        <ellipse cx="32%" cy="16%" rx="9" ry="11"/>
+        <circle cx="calc(32% - 12)" cy="calc(16% - 14)" r="5"/>
+        <circle cx="calc(32% - 4)" cy="calc(16% - 16)" r="5"/>
+        <circle cx="calc(32% + 4)" cy="calc(16% - 16)" r="5"/>
+        <circle cx="calc(32% + 12)" cy="calc(16% - 14)" r="5"/>
+        <!-- paw 2 -->
+        <ellipse cx="55%" cy="8%" rx="7" ry="9"/>
+        <circle cx="calc(55% - 10)" cy="calc(8% - 12)" r="4"/>
+        <circle cx="calc(55% - 3)" cy="calc(8% - 14)" r="4"/>
+        <circle cx="calc(55% + 3)" cy="calc(8% - 14)" r="4"/>
+        <circle cx="calc(55% + 10)" cy="calc(8% - 12)" r="4"/>
+        <!-- paw 3 -->
+        <ellipse cx="42%" cy="50%" rx="8" ry="10"/>
+        <circle cx="calc(42% - 11)" cy="calc(50% - 13)" r="4.5"/>
+        <circle cx="calc(42% - 4)" cy="calc(50% - 15)" r="4.5"/>
+        <circle cx="calc(42% + 4)" cy="calc(50% - 15)" r="4.5"/>
+        <circle cx="calc(42% + 11)" cy="calc(50% - 13)" r="4.5"/>
+        <!-- paw 4 -->
+        <ellipse cx="65%" cy="55%" rx="7" ry="9"/>
+        <circle cx="calc(65% - 10)" cy="calc(55% - 12)" r="4"/>
+        <circle cx="calc(65% - 3)" cy="calc(55% - 14)" r="4"/>
+        <circle cx="calc(65% + 3)" cy="calc(55% - 14)" r="4"/>
+        <circle cx="calc(65% + 10)" cy="calc(55% - 12)" r="4"/>
+      </g>
+
+      <!-- Bone outlines scattered -->
+      <g opacity="0.06" stroke="#8B6B3D" fill="none" stroke-width="1.5" stroke-linecap="round">
+        <g transform="translate(45%, 28%) rotate(30)">
+          <circle cx="0" cy="0" r="10"/>
+          <circle cx="60" cy="0" r="10"/>
+          <circle cx="0" cy="10" r="10"/>
+          <circle cx="60" cy="10" r="10"/>
+          <rect x="10" y="-3" width="40" height="16" rx="0"/>
+        </g>
+        <g transform="translate(20%, 82%) rotate(-15)">
+          <circle cx="0" cy="0" r="8"/>
+          <circle cx="50" cy="0" r="8"/>
+          <circle cx="0" cy="8" r="8"/>
+          <circle cx="50" cy="8" r="8"/>
+          <rect x="8" y="-2" width="34" height="12" rx="0"/>
+        </g>
+        <g transform="translate(68%, 20%) rotate(10)">
+          <circle cx="0" cy="0" r="7"/>
+          <circle cx="44" cy="0" r="7"/>
+          <circle cx="0" cy="7" r="7"/>
+          <circle cx="44" cy="7" r="7"/>
+          <rect x="7" y="-2" width="30" height="11" rx="0"/>
+        </g>
+      </g>
+
+      <!-- Hearts -->
+      <g opacity="0.07" fill="rgba(210,130,110,0.5)" stroke="none">
+        <path d="M calc(38% - 0) calc(38% + 0) m-8,0 a8,8,0,0,1,16,0 a8,8,0,0,1,8,-8 a8,8,0,0,1,0,16 l-16,16 l-16,-16 a8,8,0,0,1,0,-16 a8,8,0,0,1,8,8 Z" transform="translate(38%, 38%) scale(0.5)"/>
+        <path transform="translate(72%, 78%) scale(0.4)" d="M0,-10 C-5,-18 -18,-18 -18,-8 C-18,0 -10,8 0,16 C10,8 18,0 18,-8 C18,-18 5,-18 0,-10 Z"/>
+        <path transform="translate(22%, 45%) scale(0.35)" d="M0,-10 C-5,-18 -18,-18 -18,-8 C-18,0 -10,8 0,16 C10,8 18,0 18,-8 C18,-18 5,-18 0,-10 Z"/>
+        <path transform="translate(58%, 75%) scale(0.3)" d="M0,-10 C-5,-18 -18,-18 -18,-8 C-18,0 -10,8 0,16 C10,8 18,0 18,-8 C18,-18 5,-18 0,-10 Z"/>
+      </g>
+
+    </svg>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">
+      <span class="logo-paw">🐾</span>
+      Pawfect<span>Grooming</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#booking">Book</a>
+    </div>
+    <a href="#booking" class="nav-cta">Book now</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <div class="hero-eyebrow">✦ Austin's most loving groomers</div>
+      <h1>Every pet deserves<br><em>to feel beautiful.</em></h1>
+      <p class="hero-sub">We treat every dog and cat like our own. Gentle, stress-free grooming with real love in every brush stroke — right here in Austin, TX.</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn-primary">Book an appointment</a>
+        <a href="tel:5124739201" class="btn-outline">Call (512) 473-9201</a>
+      </div>
+      <div class="hero-badges">
+        <div class="badge">🐶 Dog friendly</div>
+        <div class="badge">🐱 Cats welcome</div>
+        <div class="badge">✂️ All breeds</div>
+      </div>
+    </div>
+    <div class="hero-image-stack">
+      <div class="hero-card hero-card--main">
+        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500&q=80&auto=format&fit=crop" alt="Happy groomed golden retriever" loading="eager"/>
+      </div>
+      <div class="hero-card hero-card--secondary">
+        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=360&q=80&auto=format&fit=crop" alt="Two happy dogs running" loading="eager"/>
+      </div>
+      <div class="hero-float-badge">
+        <span class="float-num">4.9★</span>
+        <span class="float-label">200+ happy clients</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services-section" id="services">
+    <div class="section-header">
+      <div class="section-eyebrow">✦ What we offer</div>
+      <h2>Everything your<br>pet needs</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-emoji">✂️</div>
+        <h3>Full Groom</h3>
+        <p>Bath, blow-dry, haircut styled to breed standard or your preference, ear cleaning, nail trim.</p>
+      </div>
+      <div class="service-card service-card--featured">
+        <div class="service-label">Most popular</div>
+        <div class="service-emoji">🛁</div>
+        <h3>Bath & Brush</h3>
+        <p>Deep cleanse shampoo, conditioner, blow-dry, brush out, and a light tidy up. Perfect between grooms.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-emoji">💅</div>
+        <h3>Nail & Paw Care</h3>
+        <p>Nail trim, filing, paw pad moisturize, and fur between pads trimmed. Quick 20-minute session.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-emoji">👂</div>
+        <h3>Ear & Teeth</h3>
+        <p>Gentle ear cleaning to prevent infection, and teeth brushing with pet-safe enzymatic toothpaste.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-emoji">🐱</div>
+        <h3>Cat Grooming</h3>
+        <p>Calm, patient cat-specific grooming: deshedding, mat removal, bath if needed, and nail clipping.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-emoji">✨</div>
+        <h3>Spa Add-ons</h3>
+        <p>Blueberry facial, de-shedding treatment, bandana or bow, cologne, and whitening shampoo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header centered">
+      <div class="section-eyebrow">✦ Our happy clients</div>
+      <h2>Fresh from<br>the salon</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall">
+        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&q=80&auto=format&fit=crop" alt="Groomed golden retriever" loading="lazy"/>
+        <div class="gallery-tag">Golden Retriever · Full Groom</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=400&q=80&auto=format&fit=crop" alt="Cute golden puppy" loading="lazy"/>
+        <div class="gallery-tag">Labrador · Bath & Brush</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=400&q=80&auto=format&fit=crop" alt="Happy dog after groom" loading="lazy"/>
+        <div class="gallery-tag">Mixed breed · Full Groom</div>
+      </div>
+      <div class="gallery-item wide">
+        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=700&q=80&auto=format&fit=crop" alt="Two happy dogs" loading="lazy"/>
+        <div class="gallery-tag">Best friends · Spa Day</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=400&q=80&auto=format&fit=crop" alt="Fluffy dog portrait" loading="lazy"/>
+        <div class="gallery-tag">Poodle mix · Full Groom</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section why-section">
+    <div class="why-inner">
+      <div class="why-text-side">
+        <div class="section-eyebrow">✦ Why pet parents love us</div>
+        <h2>Grooming with<br>heart & care</h2>
+        <p class="why-intro">We know your pet is family. That's why we take our time, use gentle products, and make sure every visit is a happy one.</p>
+        <div class="why-items">
+          <div class="why-item">
+            <span class="why-icon">🌿</span>
+            <div>
+              <strong>Natural, pet-safe products</strong>
+              <p>No harsh chemicals. We use gentle, cruelty-free shampoos and conditioners suitable for sensitive skin.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="why-icon">⏱️</span>
+            <div>
+              <strong>No cage drying</strong>
+              <p>We hand-dry every pet. Safer, calmer, and so much more comfortable — especially for anxious animals.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="why-icon">🏠</span>
+            <div>
+              <strong>Small salon, big attention</strong>
+              <p>We only take a few appointments per day so your pet gets our full, undivided focus — not rushed.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="why-icon">📸</span>
+            <div>
+              <strong>After-photo every visit</strong>
+              <p>We send you a cute photo of your freshly groomed pet before pickup. Because you deserve to smile too.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-image-side">
+        <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=560&q=80&auto=format&fit=crop" alt="Groomer caring for a dog" loading="lazy"/>
+        <div class="why-stat-box">
+          <span class="why-stat-num">8+</span>
+          <span class="why-stat-label">Years of experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section pricing-section" id="pricing">
+    <div class="section-header centered">
+      <div class="section-eyebrow">✦ Transparent pricing</div>
+      <h2>Simple, honest prices</h2>
+      <p class="section-sub">Final price may vary slightly by coat condition, size, or temperament. We'll always confirm before we start.</p>
+    </div>
+    <div class="price-tabs">
+      <button class="tab-btn active" onclick="switchTab('dogs', this)">🐶 Dogs</button>
+      <button class="tab-btn" onclick="switchTab('cats', this)">🐱 Cats</button>
+    </div>
+    <div class="price-grid" id="dogs">
+      <div class="price-card">
+        <div class="price-size">X-Small</div>
+        <div class="price-example">Chihuahua, Yorkie, Maltese</div>
+        <div class="price-row"><span>Bath & Brush</span><strong>$45</strong></div>
+        <div class="price-row"><span>Full Groom</span><strong>$65</strong></div>
+        <div class="price-row"><span>Nails only</span><strong>$15</strong></div>
+      </div>
+      <div class="price-card price-card--featured">
+        <div class="price-popular">Most booked</div>
+        <div class="price-size">Small</div>
+        <div class="price-example">Shih Tzu, Bichon, Poodle</div>
+        <div class="price-row"><span>Bath & Brush</span><strong>$55</strong></div>
+        <div class="price-row"><span>Full Groom</span><strong>$80</strong></div>
+        <div class="price-row"><span>Nails only</span><strong>$15</strong></div>
+      </div>
+      <div class="price-card">
+        <div class="price-size">Medium</div>
+        <div class="price-example">Cocker Spaniel, Beagle, Corgi</div>
+        <div class="price-row"><span>Bath & Brush</span><strong>$65</strong></div>
+        <div class="price-row"><span>Full Groom</span><strong>$95</strong></div>
+        <div class="price-row"><span>Nails only</span><strong>$18</strong></div>
+      </div>
+      <div class="price-card">
+        <div class="price-size">Large</div>
+        <div class="price-example">Golden, Husky, Lab, Doodle</div>
+        <div class="price-row"><span>Bath & Brush</span><strong>$85</strong></div>
+        <div class="price-row"><span>Full Groom</span><strong>$120+</strong></div>
+        <div class="price-row"><span>Nails only</span><strong>$22</strong></div>
+      </div>
+    </div>
+    <div class="price-grid hidden" id="cats">
+      <div class="price-card">
+        <div class="price-size">Short hair</div>
+        <div class="price-example">Domestic Shorthair, Siamese</div>
+        <div class="price-row"><span>Bath & Brush</span><strong>$55</strong></div>
+        <div class="price-row"><span>Full Groom</span><strong>$75</strong></div>
+        <div class="price-row"><span>Nails only</span><strong>$15</strong></div>
+      </div>
+      <div class="price-card price-card--featured">
+        <div class="price-popular">Most booked</div>
+        <div class="price-size">Long hair</div>
+        <div class="price-example">Maine Coon, Persian, Ragdoll</div>
+        <div class="price-row"><span>Bath & Brush</span><strong>$70</strong></div>
+        <div class="price-row"><span>Full Groom</span><strong>$95</strong></div>
+        <div class="price-row"><span>Nails only</span><strong>$15</strong></div>
+      </div>
+      <div class="price-card">
+        <div class="price-size">De-matting</div>
+        <div class="price-example">Add-on to any service</div>
+        <div class="price-row"><span>Light mats</span><strong>+$20</strong></div>
+        <div class="price-row"><span>Heavy mats</span><strong>+$40</strong></div>
+        <div class="price-row"><span>Shave-down</span><strong>from $85</strong></div>
+      </div>
+    </div>
+    <div class="addons-row">
+      <div class="addon">🫐 Blueberry facial <strong>+$12</strong></div>
+      <div class="addon">🌸 Cologne / spritz <strong>+$8</strong></div>
+      <div class="addon">🎀 Bandana or bow <strong>+$5</strong></div>
+      <div class="addon">💎 Teeth brushing <strong>+$15</strong></div>
+      <div class="addon">🐾 Paw balm <strong>+$10</strong></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews-section">
+    <div class="section-header centered">
+      <div class="section-eyebrow">✦ What pet parents say</div>
+      <h2>Loved in Austin</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>"My golden retriever came home looking like a show dog! So fluffy and smelling amazing. They even sent me a photo before pickup. Will never go anywhere else."</p>
+        <div class="reviewer">— Sarah M., Austin TX</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>"My anxious rescue used to shake at the groomer. After one visit here he walked out calm and happy. They are so patient and kind — highly recommended."</p>
+        <div class="reviewer">— James R., Austin TX</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>"Finally found a place that handles my Persian cat without stress. She's always clean, mat-free and in a great mood when I pick her up. Amazing team!"</p>
+        <div class="reviewer">— Priya K., Round Rock TX</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking-section" id="booking">
+    <div class="booking-inner">
+      <div class="booking-info">
+        <div class="section-eyebrow">✦ Ready to book?</div>
+        <h2>Let's make your<br>pet shine ✨</h2>
+        <p>Fill out the form and we'll confirm your appointment within a few hours. First visit? We'll walk you through everything.</p>
+        <div class="contact-list">
+          <div class="contact-item">
+            <span>📞</span>
+            <div>
+              <strong>(512) 473-9201</strong>
+              <span>Mon–Sat 9 AM – 6 PM</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span>📍</span>
+            <div>
+              <strong>2314 S Lamar Blvd, Suite 4</strong>
+              <span>Austin, TX 78704</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span>✉️</span>
+            <div>
+              <strong>hello@pawfectgrooming.com</strong>
+              <span>We reply within 2 hours</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span>🕐</span>
+            <div>
+              <strong>Hours</strong>
+              <span>Mon–Fri 9–6 · Sat 9–4 · Sun closed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="booking-form-wrap">
+        <form id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="owner">Your name</label>
+              <input type="text" id="owner" placeholder="Jane Smith" required>
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" placeholder="(512) 000-0000" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="petname">Pet's name</label>
+              <input type="text" id="petname" placeholder="Buddy" required>
+            </div>
+            <div class="form-field">
+              <label for="pettype">Pet type</label>
+              <select id="pettype" required>
+                <option value="">Select...</option>
+                <option>Dog</option>
+                <option>Cat</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="breed">Breed &amp; approximate size</label>
+            <input type="text" id="breed" placeholder="e.g. Golden Retriever, large" required>
+          </div>
+          <div class="form-field">
+            <label for="service">Service</label>
+            <select id="service" required>
+              <option value="">Choose a service...</option>
+              <option>Bath &amp; Brush</option>
+              <option>Full Groom</option>
+              <option>Nails only</option>
+              <option>Ears &amp; Teeth</option>
+              <option>Cat grooming</option>
+              <option>Spa package (full groom + add-ons)</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="date">Preferred date</label>
+            <input type="date" id="date" required>
+          </div>
+          <div class="form-field">
+            <label for="notes">Anything we should know? (optional)</label>
+            <textarea id="notes" rows="3" placeholder="Allergies, anxiety, special requests..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Book my appointment 🐾</button>
+          <div id="formSuccess" class="form-success" hidden>
+            🐾 Booked! We'll text you a confirmation shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <div class="footer-logo">🐾 PawfectGrooming</div>
+      <div class="footer-tagline">Grooming with love, Austin TX</div>
+    </div>
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#booking">Book</a>
+    </div>
+    <div class="footer-copy">© 2025 Pawfect Grooming. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
